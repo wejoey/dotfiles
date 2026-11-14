@@ -1,7 +1,9 @@
-function envvar --argument pattern
+function envvar --description 'List environment variables, optionally filtered' --argument-names pattern
     if test -z "$pattern"
         env
+    else if command -q rg
+        env | rg -i -- $pattern
     else
-        env | rg -i $pattern
+        env | grep -i -- $pattern
     end
 end
