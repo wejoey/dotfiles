@@ -5,6 +5,6 @@
 ```shell
 # export
 defaults export com.superlogical.rex ~/git/dotfiles/rex.plist
-# import
-defaults import com.superlogical.rex ~/git/dotfiles/rex.plist
+# import (seems to be working only from current folder)
+defaults import com.superlogical.rex rex.plist
 ```
